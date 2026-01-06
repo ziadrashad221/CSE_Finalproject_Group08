@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+
+<!--
+====================================================
+File: events.html
+Project: EventPlanner
+Author: Ziad Rashad Saeed | ID: 222100664
+Description: Events page displaying upcoming events in a table format with event name, date, location, and cost.
+Users can browse through all available educational events and view detailed information about each event.
+====================================================
+-->
+
+<html lang="en">
+<head>
+    <!-- Meta element for charset set to UTF-8 -->
+    <meta charset="UTF-8">
+    
+    <!-- Meta element for viewport with width=device-width, initial-scale=1.0 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Meta element for description with page-specific description for SEO -->
+    <meta name="description" content="View upcoming events at EventPlanner including conferences, workshops, and seminars with dates, locations, and costs">
+    
+    <!-- Meta element for keywords with relevant keywords separated by commas -->
+    <meta name="keywords" content="events, conferences, workshops, seminars, EventPlanner, event planning, event schedule">
+    
+    <!-- Meta element for author with full name -->
+    <meta name="author" content="Ziad Rashad Saeed">
+    
+    <!-- Title element with descriptive page title followed by "-EventPlanner" -->
+    <title>Events - EventPlanner</title>
+    
+    <!-- CSS stylesheet link for consistent styling -->
+    <link rel="stylesheet" href="../css/events.css">
+</head>
+
+<body>
+
+    <!-- ======== HEADER ELEMENT ======== -->
+    <!-- Header element for site header with logo and navigation -->
+    <header>
+        <!-- Site logo/title -->
+        <h1>EventPlanner</h1>
+        
+        <!-- ======== PRIMARY NAVIGATION MENU ======== -->
+        <!-- Navigation structure using nav element with id="main-navigation" and role="navigation" -->
+        <!-- Containing unordered list ul with list items li containing anchor links -->
+        <nav id="main-navigation" role="navigation">
+            <ul>
+                <!-- Home linking to index.html or ../ depending on page location -->
+                <li><a href="../index.html">Home</a></li>
+                
+                <!-- About Us link -->
+                <li><a href="about.html">About Us</a></li>
+                
+                <!-- Events link -->
+                <li><a href="events.html">Events</a></li>
+                
+                <!-- Course Catalog link -->
+                <li><a href="course-cataloge.html">Course Catalog</a></li>
+                
+                <!-- Student Dashboard link -->
+                <li><a href="student-dashboard.html">Student Dashboard</a></li>
+                
+                <!-- Registration link -->
+                <li><a href="registration.html">Registration</a></li>
+                
+                <!-- Budget Calculator link -->
+                <li><a href="budget-calculator.html">Budget Calculator</a></li>
+                
+                <!-- Contact Me link -->
+                <li><a href="contact.html">Contact Me</a></li>
+                
+                <!-- University Name as external link with target="_blank" and rel="noopener noreferrer" -->
+                <li><a href="https://www.gu.edu.eg" target="_blank" rel="noopener noreferrer">Galala University</a></li>
+            </ul>
+        </nav>
+        <!-- ======== END PRIMARY NAVIGATION ======== -->
+    </header>
+    <!-- ======== END HEADER ======== -->
+
+
+    <!-- ======== MAIN CONTENT AREA ======== -->
+    <!-- Main element for main content area -->
+    <main>
+
+        <!-- Section element for thematic grouping -->
+        <section>
+            
+            <!-- Article element for self-contained content -->
+            <article>
+                
+                <!-- Heading for events table section -->
+                <h2>Upcoming Events</h2>
+                
+                <!-- Table displaying upcoming events (name, date, location, cost) -->
+                <!-- Table element with proper semantic structure -->
+                <table>
+                    <!-- Caption element for table description -->
+                    <caption>Event Schedule - Upcoming Educational Events</caption>
+                    
+                    <!-- Table header section -->
+                    <thead>
+                        <tr>
+                            <!-- Table header cells for column titles -->
+                            <th>Name</th>
+                            <th>Date</th>
+                            <th>Location</th>
+                            <th>Cost</th>
+                        </tr>
+                    </thead>
+                    
+                    <!-- Table body section with event data -->
+                    <tbody>
+                        <!-- First event row -->
+                        <tr>
+                            <td>Tech Conference 2025</td>
+                            <!-- Time element for dates and times with datetime attribute -->
+                            <td><time datetime="2025-03-10">March 10, 2025</time></td>
+                            <td>Cairo, Egypt</td>
+                            <td>$100</td>
+                        </tr>
+                        
+                        <!-- Second event row -->
+                        <tr>
+                            <td>Business Meetup</td>
+                            <!-- Time element for dates and times with datetime attribute -->
+                            <td><time datetime="2025-04-20">April 20, 2025</time></td>
+                            <td>Alexandria, Egypt</td>
+                            <td>Free</td>
+                        </tr>
+                        
+                        <!-- Third event row -->
+                        <tr>
+                            <td>Music Festival</td>
+                            <!-- Time element for dates and times with datetime attribute -->
+                            <td><time datetime="2025-05-15">May 15, 2025</time></td>
+                            <td>Giza, Egypt</td>
+                            <td>$50</td>
+                        </tr>
+                        
+                        <!-- Fourth event row -->
+                        <tr>
+                            <td>Academic Workshop</td>
+                            <!-- Time element for dates and times with datetime attribute -->
+                            <td><time datetime="2025-06-01">June 1, 2025</time></td>
+                            <td>Cairo, Egypt</td>
+                            <td>$75</td>
+                        </tr>
+                        
+                        <!-- Fifth event row -->
+                        <tr>
+                            <td>Science Symposium</td>
+                            <!-- Time element for dates and times with datetime attribute -->
+                            <td><time datetime="2025-07-12">July 12, 2025</time></td>
+                            <td>Luxor, Egypt</td>
+                            <td>$90</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <!-- ======== END TABLE ======== -->
+
+                <!-- Unordered list for additional event information -->
+                <ul>
+                    <li>All events require advance registration</li>
+                    <li>Early bird discounts available for paid events</li>
+                    <li>Free events are open to all attendees</li>
+                </ul>
+
+            </article>
+            <!-- ======== END ARTICLE ======== -->
+
+        </section>
+        <!-- ======== END SECTION ======== -->
+
+    </main>
+    <!-- ======== END MAIN CONTENT ======== -->
+
+    <!-- ======== FOOTER ELEMENT ======== -->
+    <!-- Footer element for site footer -->
+    <!-- Footer Links on every page: Footer element must contain div with class="footer-content" -->
+    <footer>
+        <!-- Footer content container with multiple subsections -->
+        <div class="footer-content">
+
+            <!-- Footer links section with links to: About Us, Contact, Privacy Policy placeholder, Terms of Service placeholder -->
+            <section class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                </ul>
+            </section>
+
+            <!-- Footer contact section with mailto link -->
+            <section class="footer-contact">
+                <h4>Contact</h4>
+                <p>
+                    Email:
+                    <a href="mailto:support@educonnect.com">support@educonnect.com</a>
+                </p>
+            </section>
+
+            <!-- Footer social media section with links to: LinkedIn, Facebook, Twitter -->
+            <!-- All with target="_blank" and rel="noopener" -->
+            <section class="footer-social">
+                <h4>Follow Us</h4>
+                <a href="https://www.linkedin.com" target="_blank" rel="noopener">LinkedIn</a> |
+                <a href="https://www.facebook.com" target="_blank" rel="noopener">Facebook</a> |
+                <a href="https://www.twitter.com" target="_blank" rel="noopener">Twitter</a>
+            </section>
+
+        </div>
+        <!-- ======== END FOOTER CONTENT ======== -->
+
+        <!-- Footer copyright section with paragraph showing "© 2025 EventPlanner. All rights reserved." -->
+        <!-- Last Updated using time element with datetime attribute -->
+        <p>© 2025 EventPlanner. All rights reserved.</p>
+        <p>
+            Last Updated:
+            <time datetime="2025-01-01">January 1, 2025</time>
+        </p>
+    </footer>
+    <!-- ======== END FOOTER ======== -->
+
+    <!-- JavaScript files for interactive functionality -->
+    <script src="../scripts/Event.js" defer></script>
+    <script src="../scripts/EventManager.js" defer></script>
+
+</body>
+</html>

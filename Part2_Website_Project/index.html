@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+
+<!--
+====================================================
+File: index.html
+Project: EventPlanner Website
+Author: Ziad Rashad Saeed | ID: 222100664
+Description: Homepage of EventPlanner website with two-column layout showing event listings on the left and search/filter options on the right.
+This page serves as the main entry point to the website and provides navigation to all other sections.
+====================================================
+-->
+
+<html lang="en">
+<head>
+    <!-- Meta element for charset set to UTF-8 -->
+    <meta charset="UTF-8">
+    
+    <!-- Meta element for viewport with width=device-width, initial-scale=1.0 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Meta element for description with page-specific description for SEO -->
+    <meta name="description" content="EventPlanner homepage - Discover events, courses, and resources for event planning and management">
+    
+    <!-- Meta element for keywords with relevant keywords separated by commas -->
+    <meta name="keywords" content="events, event planning, courses, EventPlanner, workshops, seminars, event management">
+    
+    <!-- Meta element for author with full name -->
+    <meta name="author" content="Ziad Rashad Saeed">
+    
+    <!-- Title element with descriptive page title followed by "-EventPlanner" -->
+    <title>Home - EventPlanner</title>
+    
+    <!-- CSS stylesheet link for consistent styling -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- ======== HEADER ELEMENT ======== -->
+    <!-- Header element for site header with logo and navigation -->
+    <header>
+        <!-- Site logo/title -->
+        <h1>EventPlanner</h1>
+        
+        <!-- ======== PRIMARY NAVIGATION MENU ======== -->
+        <!-- Navigation structure using nav element with id="main-navigation" and role="navigation" -->
+        <!-- Containing unordered list ul with list items li containing anchor links -->
+        <nav id="main-navigation" role="navigation">
+            <ul>
+                <!-- Home linking to index.html -->
+                <li><a href="index.html">Home</a></li>
+                
+                <!-- About Us link -->
+                <li><a href="pages/about.html">About Us</a></li>
+                
+                <!-- Events link -->
+                <li><a href="pages/events.html">Events</a></li>
+                
+                <!-- Course Catalog link -->
+                <li><a href="pages/course-cataloge.html">Course Catalog</a></li>
+                
+                <!-- Student Dashboard link -->
+                <li><a href="pages/student-dashboard.html">Student Dashboard</a></li>
+                
+                <!-- Registration link -->
+                <li><a href="pages/registration.html">Registration</a></li>
+                
+                <!-- Budget Calculator link -->
+                <li><a href="pages/budget-calculator.html">Budget Calculator</a></li>
+                
+                <!-- Contact Me link -->
+                <li><a href="pages/contact.html">Contact Me</a></li>
+                
+                <li><a href="pages/thank-you.html">thank-you</a></li>
+                
+                <!-- University Name as external link with target="_blank" and rel="noopener noreferrer" -->
+                <li><a href="https://www.gu.edu.eg" target="_blank" rel="noopener noreferrer">Galala University</a></li>
+            </ul>
+        </nav>
+        <!-- ======== END PRIMARY NAVIGATION ======== -->
+    </header>
+    <!-- ======== END HEADER ======== -->
+
+    <!-- ======== MAIN CONTENT AREA ======== -->
+    <!-- Main element for main content area -->
+    <!-- Homepage does NOT include breadcrumb navigation -->
+    <main>
+
+        <!-- ======== TWO-COLUMN LAYOUT CONTAINER ======== -->
+        <!-- Section element for thematic grouping of two-column layout -->
+        <section class="two-column-layout">
+
+            <!-- ======== LEFT COLUMN: EVENT LISTINGS ======== -->
+            <!-- Section element contains event listings on the left -->
+            <section class="event-listings">
+                
+                <!-- Article element for self-contained content -->
+                <article>
+                    
+                    <!-- Heading for upcoming events section -->
+                    <h2>Upcoming Events</h2>
+                    
+                    <!-- Unordered list showing event listings -->
+                    <ul>
+                        <li>Tech Conference 2025 - <time datetime="2025-03-10">March 10, 2025</time></li>
+                        <li>Business Meetup - <time datetime="2025-04-20">April 20, 2025</time></li>
+                        <li>Music Festival - <time datetime="2025-05-15">May 15, 2025</time></li>
+                        <li>Academic Workshop - <time datetime="2025-06-01">June 1, 2025</time></li>
+                    </ul>
+
+                    <!-- Figure element for images with captions -->
+                    <!-- Embedded media: images related to events -->
+                    <figure>
+                        <img src="images/image-1.jpg" alt="People attending an educational event">
+                        <!-- Figcaption element for image caption -->
+                        <figcaption>Live Event Audience at EventPlanner Seminar</figcaption>
+                    </figure>
+
+                    <!-- Embedded media: videos related to events -->
+                    <video controls>
+                        <source src="videos/event-video.mp4.mp4" type="video/mp4">
+                        <!-- Fallback text for browsers that do not support video -->
+                        Your browser does not support the video tag.
+                    </video>
+                    
+                </article>
+                <!-- ======== END ARTICLE ======== -->
+                
+            </section>
+            <!-- ======== END LEFT COLUMN ======== -->
+
+            <!-- ======== RIGHT COLUMN: SEARCH/FILTER OPTIONS ======== -->
+            <!-- Aside element for tangentially related content (search/filter options) -->
+            <aside class="search-filter">
+                
+                <!-- Heading for search and filter section -->
+                <h3>Search & Filter Options</h3>
+                
+                <!-- Ordered list showing filter options in priority order -->
+                <ol>
+                    <li>Filter By Date</li>
+                    <li>Filter By Location</li>
+                    <li>Filter By Cost</li>
+                    <li>Filter By Category</li>
+                </ol>
+
+                <!-- Definition list for search/filter terminology -->
+                <dl>
+                    <!-- Definition term: Free Events -->
+                    <dt>Free Events</dt>
+                    <!-- Definition description: No registration cost -->
+                    <dd>Events with no registration cost required</dd>
+
+                    <!-- Definition term: Paid Events -->
+                    <dt>Paid Events</dt>
+                    <!-- Definition description: Require payment -->
+                    <dd>Events that require payment for registration</dd>
+
+                    <!-- Definition term: Workshops -->
+                    <dt>Workshops</dt>
+                    <!-- Definition description: Interactive learning sessions -->
+                    <dd>Interactive learning sessions with hands-on activities</dd>
+                </dl>
+
+                <!-- Search form placeholder (can be enhanced with JavaScript) -->
+                <form action="#" method="get">
+                    <label for="search-input">Search Events:</label>
+                    <input type="text" id="search-input" name="search" placeholder="Enter event name...">
+                    <button type="submit">Search</button>
+                </form>
+                
+            </aside>
+            <!-- ======== END RIGHT COLUMN ======== -->
+
+        </section>
+        <!-- ======== END TWO-COLUMN LAYOUT ======== -->
+
+    </main>
+    <!-- ======== END MAIN CONTENT ======== -->
+
+    <!-- ======== FOOTER ELEMENT ======== -->
+    <!-- Footer element for site footer -->
+    <!-- Footer Links on every page: Footer element must contain div with class="footer-content" -->
+    <footer>
+        <!-- Footer content container with multiple subsections -->
+        <div class="footer-content">
+
+            <!-- Footer links section with links to: About Us, Contact, Privacy Policy placeholder, Terms of Service placeholder -->
+            <section class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="pages/about.html">About Us</a></li>
+                    <li><a href="pages/contact.html">Contact</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                </ul>
+            </section>
+
+            <!-- Footer contact section with mailto link -->
+            <section class="footer-contact">
+                <h4>Contact</h4>
+                <p>
+                    Email:
+                    <a href="mailto:support@educonnect.com">support@educonnect.com</a>
+                </p>
+            </section>
+
+            <!-- Footer social media section with links to: LinkedIn, Facebook, Twitter -->
+            <!-- All with target="_blank" and rel="noopener" -->
+            <section class="footer-social">
+                <h4>Follow Us</h4>
+                <a href="https://www.linkedin.com" target="_blank" rel="noopener">LinkedIn</a> |
+                <a href="https://www.facebook.com" target="_blank" rel="noopener">Facebook</a> |
+                <a href="https://www.twitter.com" target="_blank" rel="noopener">Twitter</a>
+            </section>
+
+        </div>
+        <!-- ======== END FOOTER CONTENT ======== -->
+
+        <!-- Footer copyright section with paragraph showing "© 2025 EventPlanner. All rights reserved." -->
+        <!-- Last Updated using time element with datetime attribute -->
+        <p>© 2025 EventPlanner. All rights reserved.</p>
+        <p>
+            Last Updated:
+            <time datetime="2025-01-01">January 1, 2025</time>
+        </p>
+    </footer>
+    <!-- ======== END FOOTER ======== -->
+
+    <!-- JavaScript files for interactive functionality -->
+    <script src="scripts/main.js" defer></script>
+    <script src="scripts/ParallaxEffect.js" defer></script>
+
+</body>
+</html>

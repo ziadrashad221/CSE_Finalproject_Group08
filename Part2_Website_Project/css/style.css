@@ -1,0 +1,338 @@
+/*
+ID & Name: 222100194 & Adham Allam
+Course: CSE211 Web Programming
+Assignment: Course Project
+Description: The purpose of this .css file is to style the homepage (index.html)
+in the course project. This page displays upcoming events in a two-column layout
+with event listings on the left and search/filter options on the right sidebar.
+*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #f4f6f8 0%, #e5e7eb 100%);
+    color: #1f2937;
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 100%);
+    color: #ffffff;
+    padding: 25px 20px;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.25);
+}
+
+nav {
+    background-color: #2563eb;
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+    margin: 0;
+}
+
+nav ul li a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 10px 20px;
+    border-radius: 6px;
+    background-color: #3b82f6;
+}
+
+
+nav[aria-label="breadcrumb"] {
+    background-color: #e5e7eb;
+    padding: 12px 20px;
+    font-size: 14px;
+    border-bottom: 1px solid #d1d5db;
+}
+
+nav[aria-label="breadcrumb"] a {
+    color: #1e40af;
+    background: transparent;
+}
+
+
+main {
+    padding: 30px 20px;
+    flex: 1;
+}
+
+main > section {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    max-width: 1200px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+section > section {
+    flex: 3;
+    min-width: 300px;
+}
+
+article, aside {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+
+article h2, aside h3 {
+    color: #1e40af;
+    font-weight: 700;
+    border-bottom: 3px solid #2563eb;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+article h2 {
+    font-size: 2rem;
+}
+
+aside {
+    flex: 1;
+    min-width: 250px;
+}
+
+aside h3 {
+    font-size: 1.75rem;
+}
+
+article p {
+    color: #4b5563;
+    margin-bottom: 15px;
+    line-height: 1.8;
+}
+
+ul {
+    margin-left: 25px;
+    margin-bottom: 20px;
+}
+
+ul li {
+    color: #4b5563;
+    margin-bottom: 10px;
+}
+
+
+ol, dl {
+    margin-left: 20px;
+}
+
+ol li {
+    color: #4b5563;
+    margin-bottom: 12px;
+}
+
+
+dl dt {
+    color: #1e40af;
+    font-weight: 600;
+    margin-top: 15px;
+}
+
+dl dd {
+    color: #4b5563;
+    margin-left: 20px;
+    margin-bottom: 10px;
+}
+
+figure {
+    margin: 20px 0;
+    text-align: center;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+
+figure img {
+    width: 100%;
+    max-width: 400px;
+    border-radius: 8px;
+    display: block;
+    margin: 0 auto;
+}
+
+figcaption {
+    font-size: 14px;
+    color: #6b7280;
+    margin-top: 10px;
+    font-style: italic;
+}
+
+video {
+    width: 100%;
+    max-width: 400px;
+    margin: 20px auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    display: block;
+}
+
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+label {
+    font-weight: 600;
+    color: #1f2937;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="search"] {
+    padding: 12px 15px;
+    border: 2px solid #e5e7eb;
+    border-radius: 6px;
+}
+
+input:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+button[type="submit"] {
+    padding: 12px 25px;
+    background: linear-gradient(135deg, #1e40af 0%, #2563eb 100%);
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+
+a {
+    color: #2563eb;
+    text-decoration: none;
+}
+
+
+footer {
+    background: linear-gradient(135deg, #1e3a8a 0%, #1f2937 100%);
+    color: #ffffff;
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: 40px;
+    box-shadow: 0 -4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.footer-content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 30px;
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto 20px;
+}
+
+.footer-content section {
+    flex: 1;
+    min-width: 200px;
+    text-align: left;
+    background: transparent;
+    padding: 0;
+    box-shadow: none;
+}
+
+.footer-content h4 {
+    margin-bottom: 15px;
+    font-size: 1.2rem;
+    border-bottom: 2px solid #2563eb;
+    padding-bottom: 8px;
+}
+
+.footer-content ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.footer-content a {
+    color: #93c5fd;
+}
+
+.footer-content a:hover {
+    color: #ffffff;
+}
+
+footer p {
+    margin-top: 15px;
+    color: #d1d5db;
+    font-size: 0.9rem;
+}
+
+footer time {
+    color: #93c5fd;
+}
+
+
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 1.75rem;
+    }
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+    nav ul li a {
+        width: 100%;
+        text-align: center;
+    }
+    main > section {
+        flex-direction: column;
+    }
+    .footer-content {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+    header h1 {
+        font-size: 1.5rem;
+    }
+    article, aside {
+        padding: 20px;
+    }
+    article h2 {
+        font-size: 1.5rem;
+    }
+}

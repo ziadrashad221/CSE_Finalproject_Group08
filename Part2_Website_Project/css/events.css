@@ -1,0 +1,293 @@
+/*
+ID & Name: 222100194 & Adham Allam
+Course: CSE211 Web Programming
+Assignment: Course Project
+Description: The purpose of this .css file is to style the Events page (events.html)
+in the course project. This page displays upcoming events in a table format showing event name,
+date, location, and cost, allowing users to browse through all available educational events.
+*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #f4f6f8 0%, #e5e7eb 100%);
+    color: #1f2937;
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 100%);
+    color: #ffffff;
+    text-align: center;
+    padding: 25px 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.25);
+}
+
+nav {
+    background-color: #2563eb;
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+    margin: 0;
+}
+
+nav ul li a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    margin: 0 15px;
+    padding: 10px 20px;
+    border-radius: 6px;
+    background-color: #3b82f6;
+}
+
+
+main {
+    padding: 40px 20px;
+    flex: 1;
+    max-width: 1200px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+section {
+    background: #ffffff;
+    padding: 35px;
+    width: 100%;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+
+article h2 {
+    color: #1e40af;
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 25px;
+    border-bottom: 3px solid #2563eb;
+    padding-bottom: 15px;
+}
+
+.event-cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.event-card {
+    background: #ffffff;
+    border: 2px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+
+.event-card h3 {
+    color: #1e40af;
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #2563eb;
+    padding-bottom: 10px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 25px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+caption {
+    font-size: 1.75rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: #1e3a8a;
+    text-align: left;
+}
+
+thead {
+    background: linear-gradient(135deg, #2563eb 0%, #1e40af 100%);
+    color: #ffffff;
+}
+
+th {
+    padding: 15px;
+    text-align: left;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    font-size: 0.9rem;
+}
+
+tbody tr {
+    border-bottom: 1px solid #e5e7eb;
+}
+
+
+td {
+    padding: 15px;
+    color: #4b5563;
+}
+
+time {
+    color: #6b7280;
+    font-weight: 600;
+}
+
+ul {
+    margin-left: 25px;
+    margin-top: 20px;
+}
+
+ul li {
+    color: #4b5563;
+    margin-bottom: 12px;
+}
+
+
+a {
+    color: #2563eb;
+    text-decoration: none;
+}
+
+
+footer {
+    background: linear-gradient(135deg, #1e3a8a 0%, #1f2937 100%);
+    color: #ffffff;
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: 40px;
+    box-shadow: 0 -4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.footer-content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 30px;
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto 20px;
+}
+
+.footer-content section {
+    flex: 1;
+    min-width: 200px;
+    text-align: left;
+    background: transparent;
+    padding: 0;
+    box-shadow: none;
+    margin: 0;
+}
+
+.footer-content h4 {
+    margin-bottom: 15px;
+    font-size: 1.2rem;
+    border-bottom: 2px solid #2563eb;
+    padding-bottom: 8px;
+}
+
+.footer-content ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.footer-content a {
+    color: #93c5fd;
+}
+
+.footer-content a:hover {
+    color: #ffffff;
+}
+
+footer p {
+    margin-top: 15px;
+    color: #d1d5db;
+    font-size: 0.9rem;
+}
+
+footer time {
+    color: #93c5fd;
+}
+
+
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 1.75rem;
+    }
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+    nav ul li a {
+        display: block;
+        margin: 5px 0;
+        width: 100%;
+        text-align: center;
+    }
+    section {
+        padding: 25px;
+    }
+    article h2 {
+        font-size: 1.5rem;
+    }
+    .event-cards-grid {
+        grid-template-columns: 1fr;
+    }
+    table {
+        display: block;
+        overflow-x: auto;
+    }
+    .footer-content {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+    header h1 {
+        font-size: 1.5rem;
+    }
+    section {
+        padding: 20px;
+    }
+    article h2 {
+        font-size: 1.25rem;
+    }
+    table {
+        font-size: 0.8rem;
+    }
+    th, td {
+        padding: 8px;
+    }
+}

@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+
+<!--
+====================================================
+File: registration.html
+Project: EventPlanner Website
+Author: Ziad Rashad Saeed | ID: 222100664
+Description: Registration form page for event registration allowing users to sign up for educational events.
+Form redirects to thank-you.html upon successful submission to confirm registration completion.
+====================================================
+-->
+
+<html lang="en">
+<head>
+    <!-- Meta element for charset set to UTF-8 -->
+    <meta charset="UTF-8">
+    
+    <!-- Meta element for viewport with width=device-width, initial-scale=1.0 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Meta element for description with page-specific description for SEO -->
+    <meta name="description" content="Register for educational events at EventPlanner. Fill out the registration form to secure your spot at upcoming conferences, workshops, and seminars">
+    
+    <!-- Meta element for keywords with relevant keywords separated by commas -->
+    <meta name="keywords" content="registration, events, sign up, EventPlanner, event registration, register">
+    
+    <!-- Meta element for author with full name -->
+    <meta name="author" content="Ziad Rashad Saeed">
+    
+    <!-- Title element with descriptive page title followed by "-EventPlanner" -->
+    <title>Registration - EventPlanner</title>
+    
+    <!-- CSS stylesheet link for consistent styling -->
+    <link rel="stylesheet" href="../css/registration.css">
+</head>
+
+<body>
+
+    <!-- ======== HEADER ELEMENT ======== -->
+    <!-- Header element for site header with logo and navigation -->
+    <header>
+        <!-- Site logo/title -->
+        <h1>EventPlanner</h1>
+        
+        <!-- ======== PRIMARY NAVIGATION MENU ======== -->
+        <!-- Navigation structure using nav element with id="main-navigation" and role="navigation" -->
+        <!-- Containing unordered list ul with list items li containing anchor links -->
+        <nav id="main-navigation" role="navigation">
+            <ul>
+                <!-- Home linking to index.html or ../ depending on page location -->
+                <li><a href="../index.html">Home</a></li>
+                
+                <!-- About Us link -->
+                <li><a href="about.html">About Us</a></li>
+                
+                <!-- Events link -->
+                <li><a href="events.html">Events</a></li>
+                
+                <!-- Course Catalog link -->
+                <li><a href="course-cataloge.html">Course Catalog</a></li>
+                
+                <!-- Student Dashboard link -->
+                <li><a href="student-dashboard.html">Student Dashboard</a></li>
+                
+                <!-- Registration link -->
+                <li><a href="registration.html">Registration</a></li>
+                
+                <!-- Budget Calculator link -->
+                <li><a href="budget-calculator.html">Budget Calculator</a></li>
+                
+                <!-- Contact Me link -->
+                <li><a href="contact.html">Contact Me</a></li>
+                
+                <!-- University Name as external link with target="_blank" and rel="noopener noreferrer" -->
+                <li><a href="https://www.gu.edu.eg" target="_blank" rel="noopener noreferrer">Galala University</a></li>
+            </ul>
+        </nav>
+        <!-- ======== END PRIMARY NAVIGATION ======== -->
+    </header>
+    <!-- ======== END HEADER ======== -->
+
+
+    <!-- ======== MAIN CONTENT AREA ======== -->
+    <!-- Main element for main content area -->
+    <main>
+
+        <!-- Section element for thematic grouping -->
+        <section>
+            
+            <!-- Article element for self-contained content -->
+            <article>
+                
+                <!-- Heading for registration form section -->
+                <h2>Event Registration</h2>
+                
+                <!-- Registration form redirecting to thank-you.html via Formspree -->
+                <!-- Form element with method POST and action pointing to Formspree endpoint -->
+                <form action="https://formspree.io/f/xgovokkw" method="post">
+                    
+                    <!-- Form field: Full Name -->
+                    <label for="full-name">Full Name:</label>
+                    <input type="text" id="full-name" name="full-name" required>
+                    
+                    <!-- Form field: Email Address -->
+                    <label for="email">Email Address:</label>
+                    <input type="email" id="email" name="email" required>
+                    
+                    <!-- Form field: Phone Number -->
+                    <label for="phone">Phone Number:</label>
+                    <input type="tel" id="phone" name="phone" required>
+                    
+                    <!-- Form field: Event Selection -->
+                    <label for="event">Select Event:</label>
+                    <select id="event" name="event" required>
+                        <option value="">-- Please select an event --</option>
+                        <option value="tech-conference">Tech Conference 2025</option>
+                        <option value="business-meetup">Business Meetup</option>
+                        <option value="music-festival">Music Festival</option>
+                        <option value="academic-workshop">Academic Workshop</option>
+                        <option value="science-symposium">Science Symposium</option>
+                    </select>
+                    
+                    <!-- Form field: Additional Comments (optional) -->
+                    <label for="comments">Additional Comments (Optional):</label>
+                    <textarea id="comments" name="comments" rows="4" cols="50"></textarea>
+                    
+                    <!-- Hidden input for Formspree redirect to thank-you page -->
+                    <!-- _next parameter tells Formspree where to redirect after successful form submission -->
+                    <input type="hidden" name="_next" value="thank-you.html">
+                    
+                    <!-- Submit button for form submission -->
+                    <button type="submit">Register Now</button>
+                    
+                </form>
+                <!-- ======== END FORM ======== -->
+
+                <!-- Ordered list showing registration steps -->
+                <ol>
+                    <li>Fill out the registration form above</li>
+                    <li>Select your desired event</li>
+                    <li>Submit the form</li>
+                    <li>You will be redirected to a confirmation page</li>
+                </ol>
+
+            </article>
+            <!-- ======== END ARTICLE ======== -->
+
+        </section>
+        <!-- ======== END SECTION ======== -->
+
+    </main>
+    <!-- ======== END MAIN CONTENT ======== -->
+
+    <!-- ======== FOOTER ELEMENT ======== -->
+    <!-- Footer element for site footer -->
+    <!-- Footer Links on every page: Footer element must contain div with class="footer-content" -->
+    <footer>
+        <!-- Footer content container with multiple subsections -->
+        <div class="footer-content">
+
+            <!-- Footer links section with links to: About Us, Contact, Privacy Policy placeholder, Terms of Service placeholder -->
+            <section class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                </ul>
+            </section>
+
+            <!-- Footer contact section with mailto link -->
+            <section class="footer-contact">
+                <h4>Contact</h4>
+                <p>
+                    Email:
+                    <a href="mailto:support@eventplanner.com">support@eventplanner.com</a>
+                </p>
+            </section>
+
+            <!-- Footer social media section with links to: LinkedIn, Facebook, Twitter -->
+            <!-- All with target="_blank" and rel="noopener" -->
+            <section class="footer-social">
+                <h4>Follow Us</h4>
+                <a href="https://www.linkedin.com" target="_blank" rel="noopener">LinkedIn</a> |
+                <a href="https://www.facebook.com" target="_blank" rel="noopener">Facebook</a> |
+                <a href="https://www.twitter.com" target="_blank" rel="noopener">Twitter</a>
+            </section>
+
+        </div>
+        <!-- ======== END FOOTER CONTENT ======== -->
+
+        <!-- Footer copyright section with paragraph showing "© 2025 EventPlanner. All rights reserved." -->
+        <!-- Last Updated using time element with datetime attribute -->
+        <p>© 2025 EventPlanner. All rights reserved.</p>
+        <p>
+            Last Updated:
+            <time datetime="2025-01-01">January 1, 2025</time>
+        </p>
+    </footer>
+    <!-- ======== END FOOTER ======== -->
+
+    <!-- JavaScript files for interactive functionality -->
+    <script src="../scripts/FormValidator.js" defer></script>
+    <script src="../scripts/SlidingForm.js" defer></script>
+
+</body>
+</html>

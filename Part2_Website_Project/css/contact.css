@@ -1,0 +1,213 @@
+/*
+ID & Name: 222100194 & Adham Allam
+Course: CSE211 Web Programming
+Assignment: Course Project
+Description: The purpose of this .css file is to style the Contact page (contact.html)
+in the course project. This page displays contact information including email, phone,
+and address details, along with social media links to help users get in touch with
+the EventPlanner support team for inquiries and assistance.
+*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #f4f6f8 0%, #e5e7eb 100%);
+    color: #1f2937;
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 100%);
+    color: #ffffff;
+    text-align: center;
+    padding: 25px 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.25);
+}
+
+nav {
+    background-color: #2563eb;
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+    margin: 0;
+}
+
+nav ul li a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 10px 20px;
+    border-radius: 6px;
+    background-color: #3b82f6;
+}
+
+
+main {
+    display: flex;
+    justify-content: center;
+    padding: 50px 20px;
+    flex: 1;
+}
+
+main section {
+    background: #ffffff;
+    padding: 40px;
+    width: 100%;
+    max-width: 500px;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+
+main section h2 {
+    color: #1e40af;
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 25px;
+    text-align: center;
+    border-bottom: 3px solid #2563eb;
+    padding-bottom: 15px;
+}
+
+address {
+    font-style: normal;
+    line-height: 2;
+    margin-bottom: 30px;
+    color: #4b5563;
+}
+
+address a {
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+address a:hover {
+    color: #1e3a8a;
+    text-decoration: underline;
+}
+
+main ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+main ul li a {
+    color: #ffffff;
+    background: linear-gradient(135deg, #1877f2 0%, #2563eb 100%);
+    padding: 12px 20px;
+    border-radius: 6px;
+    text-decoration: none;
+    display: block;
+    text-align: center;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+main ul li a:hover {
+    background: linear-gradient(135deg, #145dbf 0%, #1e40af 100%);
+    transform: translateY(-3px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+}
+
+footer {
+    background: linear-gradient(135deg, #1e3a8a 0%, #1f2937 100%);
+    color: #ffffff;
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: 40px;
+    box-shadow: 0 -4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 30px;
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto 20px;
+}
+
+.footer-content section {
+    flex: 1;
+    min-width: 200px;
+    text-align: left;
+    background: transparent;
+    padding: 0;
+    box-shadow: none;
+}
+
+.footer-content h4 {
+    margin-bottom: 15px;
+    font-size: 1.2rem;
+    border-bottom: 2px solid #2563eb;
+    padding-bottom: 8px;
+}
+
+.footer-content a {
+    color: #93c5fd;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-content a:hover {
+    color: #ffffff;
+}
+
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 768px) {
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+    nav ul li a {
+        width: 100%;
+        text-align: center;
+    }
+    main section {
+        padding: 30px;
+    }
+    .footer-content {
+        flex-direction: column;
+        text-align: center;
+    }
+}
